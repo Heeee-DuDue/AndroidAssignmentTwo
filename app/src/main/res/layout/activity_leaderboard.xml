@@ -1,0 +1,221 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+LeaderboardActivity Layout - Following specifications from Appendix A
+Displays top 5 high scores with player avatars, names, and scores
+-->
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:background="#FFFFFF">
+
+    <!-- Banner Section -->
+    <ImageView
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        android:layout_weight="1"
+        android:src="@drawable/img_wakamole_text"
+        android:scaleType="centerInside" />
+
+    <!-- Leaderboard Title -->
+    <TextView
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        android:layout_weight="1"
+        android:gravity="center"
+        android:textColor="@color/purple"
+        android:textAppearance="@style/TextAppearance.AppCompat.Headline"
+        android:text="Leaderboard" />
+
+    <!-- Leaderboard Entries Container -->
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        android:layout_weight="9"
+        android:layout_margin="20dp"
+        android:orientation="vertical">
+
+        <!-- Rank 1 Entry -->
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="10dp"
+            android:orientation="horizontal">
+
+            <ImageView
+                android:id="@+id/iv_leaderboard_avatar1"
+                android:layout_width="0dp"
+                android:layout_height="50dp"
+                android:layout_weight="1"
+                android:contentDescription="Rank 1 avatar" />
+
+            <TextView
+                android:id="@+id/tv_leaderboard_name1"
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_weight="1"
+                android:textAppearance="@style/TextAppearance.AppCompat.Medium"
+                android:padding="0dp"
+                android:gravity="center"
+                android:text="---" />
+
+            <TextView
+                android:id="@+id/tv_leaderboard_score1"
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_weight="1"
+                android:textAppearance="@style/TextAppearance.AppCompat.Medium"
+                android:padding="10dp"
+                android:gravity="center"
+                android:text="---" />
+
+        </LinearLayout>
+
+        <!-- Rank 2 Entry -->
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="10dp"
+            android:orientation="horizontal">
+
+            <ImageView
+                android:id="@+id/iv_leaderboard_avatar2"
+                android:layout_width="0dp"
+                android:layout_height="50dp"
+                android:layout_weight="1"
+                android:contentDescription="Rank 2 avatar" />
+
+            <TextView
+                android:id="@+id/tv_leaderboard_name2"
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_weight="1"
+                android:textAppearance="@style/TextAppearance.AppCompat.Medium"
+                android:padding="0dp"
+                android:gravity="center"
+                android:text="---" />
+
+            <TextView
+                android:id="@+id/tv_leaderboard_score2"
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_weight="1"
+                android:textAppearance="@style/TextAppearance.AppCompat.Medium"
+                android:padding="10dp"
+                android:gravity="center"
+                android:text="---" />
+
+        </LinearLayout>
+
+        <!-- Rank 3 Entry -->
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="10dp"
+            android:orientation="horizontal">
+
+            <ImageView
+                android:id="@+id/iv_leaderboard_avatar3"
+                android:layout_width="0dp"
+                android:layout_height="50dp"
+                android:layout_weight="1"
+                android:contentDescription="Rank 3 avatar" />
+
+            <TextView
+                android:id="@+id/tv_leaderboard_name3"
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_weight="1"
+                android:textAppearance="@style/TextAppearance.AppCompat.Medium"
+                android:padding="0dp"
+                android:gravity="center"
+                android:text="---" />
+
+            <TextView
+                android:id="@+id/tv_leaderboard_score3"
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_weight="1"
+                android:textAppearance="@style/TextAppearance.AppCompat.Medium"
+                android:padding="10dp"
+                android:gravity="center"
+                android:text="---" />
+
+        </LinearLayout>
+
+        <!-- Rank 4 Entry -->
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="10dp"
+            android:orientation="horizontal">
+
+            <ImageView
+                android:id="@+id/iv_leaderboard_avatar4"
+                android:layout_width="0dp"
+                android:layout_height="50dp"
+                android:layout_weight="1"
+                android:contentDescription="Rank 4 avatar" />
+
+            <TextView
+                android:id="@+id/tv_leaderboard_name4"
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_weight="1"
+                android:textAppearance="@style/TextAppearance.AppCompat.Medium"
+                android:padding="0dp"
+                android:gravity="center"
+                android:text="---" />
+
+            <TextView
+                android:id="@+id/tv_leaderboard_score4"
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_weight="1"
+                android:textAppearance="@style/TextAppearance.AppCompat.Medium"
+                android:padding="10dp"
+                android:gravity="center"
+                android:text="---" />
+
+        </LinearLayout>
+
+        <!-- Rank 5 Entry -->
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="10dp"
+            android:orientation="horizontal">
+
+            <ImageView
+                android:id="@+id/iv_leaderboard_avatar5"
+                android:layout_width="0dp"
+                android:layout_height="50dp"
+                android:layout_weight="1"
+                android:contentDescription="Rank 5 avatar" />
+
+            <TextView
+                android:id="@+id/tv_leaderboard_name5"
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_weight="1"
+                android:textAppearance="@style/TextAppearance.AppCompat.Medium"
+                android:padding="0dp"
+                android:gravity="center"
+                android:text="---" />
+
+            <TextView
+                android:id="@+id/tv_leaderboard_score5"
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_weight="1"
+                android:textAppearance="@style/TextAppearance.AppCompat.Medium"
+                android:padding="10dp"
+                android:gravity="center"
+                android:text="---" />
+
+        </LinearLayout>
+
+    </LinearLayout>
+
+</LinearLayout>
